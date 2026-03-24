@@ -8,10 +8,12 @@
 import React from "react";
 import arrowSvg from "../images/down-arrow.svg";
 import PropTypes from "prop-types";
+import image from "../images/home-hero.jpeg";
 
 const Home = ({ name, title }) => {
   return (
     <section id="home" className="min-height">
+      <img className="background" src={image} alt="Portrait photo in an indoor hallway" />
       <div style={{ position: "absolute", top: "5rem", left: "2rem", width: "17rem" }}>
         <h1>{name}</h1>
         <h2>{title}</h2>
